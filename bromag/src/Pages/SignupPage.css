@@ -1,0 +1,51 @@
+.signup-page {
+    background-color: #2b0404;
+  }
+  
+  .logo-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff8800;
+    font-size: 2rem;
+  }
+  
+  .form-section {
+    background-color: #3e1b1b;
+    padding: 2rem;
+    color: #ffffff;
+  }
+  
+  .form-section h2 {
+    color: #f0e68c;
+  }
+  
+  .form-control {
+    background-color: #4a2c2c;
+    color: #ffffff;
+    border: none;
+  }
+  
+  .form-control::placeholder {
+    color: #b3b3b3;
+  }
+  
+  .btn-warning {
+    background-color: #ff8800;
+    border: none;
+  }
+
+
+  @keyframes spinSideways {
+    from {
+      transform: rotateY(0deg);
+    }
+    to {
+      transform: rotateY(360deg);
+    }
+  }
+  
+  .sideways-spin {
+    animation: spinSideways 2s linear infinite;
+  }
+
